@@ -1,0 +1,9 @@
+{
+  "name": "openmausbot-roster-cli",
+  "version": "0.1.212",
+  "type": "module",
+  "description": "Bot roster and approval policy inspector for OpenMausBot v0.1.212",
+  "scripts": {
+    "roster": "node src/cli.mjs roster"
+  }
+}
